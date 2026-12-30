@@ -1,0 +1,696 @@
+{
+  "mujoco": "4.2.0",
+  "numpy": "2.5.5",
+  "trials": 10,
+  "word": "JEPA",
+  "policy_bytes": 3658,
+  "timestep": 0.002,
+  "settle_seconds": 0.35,
+  "tasks": {
+    "jepa_arrange": {
+      "passed": 10,
+      "rate": 1.0,
+      "warnings": 0,
+      "runs": [
+        {
+          "seed": 0,
+          "passed": true,
+          "seconds": 29.23,
+          "max_error_mm": 0.084,
+          "clearance_mm": 479.75,
+          "drift_mm": 0.0,
+          "min_lift_mm": 89.83,
+          "min_grip_steps": 1596,
+          "yaw_error_deg": 0.0271
+        },
+        {
+          "seed": 1,
+          "passed": true,
+          "seconds": 29.23,
+          "max_error_mm": 0.071,
+          "clearance_mm": 479.75,
+          "drift_mm": 0.0,
+          "min_lift_mm": 90.02,
+          "min_grip_steps": 1595,
+          "yaw_error_deg": 0.0127
+        },
+        {
+          "seed": 2,
+          "passed": true,
+          "seconds": 29.23,
+          "max_error_mm": 0.064,
+          "clearance_mm": 479.75,
+          "drift_mm": 0.0,
+          "min_lift_mm": 89.8,
+          "min_grip_steps": 1595,
+          "yaw_error_deg": 0.017
+        },
+        {
+          "seed": 3,
+          "passed": true,
+          "seconds": 29.23,
+          "max_error_mm": 0.078,
+          "clearance_mm": 479.75,
+          "drift_mm": 0.0,
+          "min_lift_mm": 90.03,
+          "min_grip_steps": 1595,
+          "yaw_error_deg": 0.0129
+        },
+        {
+          "seed": 4,
+          "passed": true,
+          "seconds": 29.23,
+          "max_error_mm": 0.063,
+          "clearance_mm": 479.75,
+          "drift_mm": 0.0,
+          "min_lift_mm": 90.32,
+          "min_grip_steps": 1595,
+          "yaw_error_deg": 0.0129
+        },
+        {
+          "seed": 5,
+          "passed": true,
+          "seconds": 29.23,
+          "max_error_mm": 0.109,
+          "clearance_mm": 479.75,
+          "drift_mm": 0.0,
+          "min_lift_mm": 90.02,
+          "min_grip_steps": 1589,
+          "yaw_error_deg": 0.0154
+        },
+        {
+          "seed": 6,
+          "passed": true,
+          "seconds": 29.23,
+          "max_error_mm": 0.078,
+          "clearance_mm": 479.75,
+          "drift_mm": 0.0,
+          "min_lift_mm": 89.93,
+          "min_grip_steps": 1595,
+          "yaw_error_deg": 0.0137
+        },
+        {
+          "seed": 7,
+          "passed": true,
+          "seconds": 29.23,
+          "max_error_mm": 0.067,
+          "clearance_mm": 479.75,
+          "drift_mm": 0.0,
+          "min_lift_mm": 90.25,
+          "min_grip_steps": 1595,
+          "yaw_error_deg": 0.0145
+        },
+        {
+          "seed": 8,
+          "passed": true,
+          "seconds": 29.23,
+          "max_error_mm": 0.064,
+          "clearance_mm": 479.75,
+          "drift_mm": 0.0,
+          "min_lift_mm": 90.15,
+          "min_grip_steps": 1596,
+          "yaw_error_deg": 0.0177
+        },
+        {
+          "seed": 9,
+          "passed": true,
+          "seconds": 29.23,
+          "max_error_mm": 0.064,
+          "clearance_mm": 479.75,
+          "drift_mm": 0.0,
+          "min_lift_mm": 90.03,
+          "min_grip_steps": 1596,
+          "yaw_error_deg": 0.0177
+        }
+      ]
+    },
+    "jepa_perturb": {
+      "passed": 10,
+      "rate": 1.0,
+      "warnings": 0,
+      "runs": [
+        {
+          "seed": 0,
+          "passed": true,
+          "push_mm": 37.78,
+          "push_target": "active",
+          "push_index": 2,
+          "push_step": 7445,
+          "seconds": 29.83,
+          "max_error_mm": 0.131,
+          "clearance_mm": 479.75,
+          "drift_mm": 0.0,
+          "min_lift_mm": 89.83,
+          "min_grip_steps": 1588,
+          "yaw_error_deg": 0.0085
+        },
+        {
+          "seed": 1,
+          "passed": true,
+          "push_mm": 33.6,
+          "push_target": "active",
+          "push_index": 3,
+          "push_step": 11062,
+          "seconds": 29.83,
+          "max_error_mm": 0.071,
+          "clearance_mm": 479.75,
+          "drift_mm": 0.0,
+          "min_lift_mm": 89.91,
+          "min_grip_steps": 1595,
+          "yaw_error_deg": 0.0127
+        },
+        {
+          "seed": 2,
+          "passed": true,
+          "push_mm": 33.36,
+          "push_target": "placed",
+          "push_index": 0,
+          "push_step": 7434,
+          "seconds": 36.45,
+          "max_error_mm": 0.064,
+          "clearance_mm": 479.75,
+          "drift_mm": 0.0,
+          "min_lift_mm": 89.8,
+          "min_grip_steps": 1595,
+          "yaw_error_deg": 0.017
+        },
+        {
+          "seed": 3,
+          "passed": true,
+          "push_mm": 35.2,
+          "push_target": "placed",
+          "push_index": 1,
+          "push_step": 10991,
+          "seconds": 36.45,
+          "max_error_mm": 0.078,
+          "clearance_mm": 479.75,
+          "drift_mm": 0.0,
+          "min_lift_mm": 89.92,
+          "min_grip_steps": 1595,
+          "yaw_error_deg": 0.0129
+        },
+        {
+          "seed": 4,
+          "passed": true,
+          "push_mm": 37.49,
+          "push_target": "active",
+          "push_index": 0,
+          "push_step": 195,
+          "seconds": 29.83,
+          "max_error_mm": 0.063,
+          "clearance_mm": 479.75,
+          "drift_mm": 0.0,
+          "min_lift_mm": 90.32,
+          "min_grip_steps": 1595,
+          "yaw_error_deg": 0.0129
+        },
+        {
+          "seed": 5,
+          "passed": true,
+          "push_mm": 30.03,
+          "push_target": "active",
+          "push_index": 0,
+          "push_step": 204,
+          "seconds": 29.83,
+          "max_error_mm": 0.11,
+          "clearance_mm": 479.75,
+          "drift_mm": 0.0,
+          "min_lift_mm": 90.02,
+          "min_grip_steps": 1589,
+          "yaw_error_deg": 0.0139
+        },
+        {
+          "seed": 6,
+          "passed": true,
+          "push_mm": 36.48,
+          "push_target": "active",
+          "push_index": 0,
+          "push_step": 201,
+          "seconds": 29.83,
+          "max_error_mm": 0.078,
+          "clearance_mm": 479.75,
+          "drift_mm": 0.0,
+          "min_lift_mm": 89.93,
+          "min_grip_steps": 1595,
+          "yaw_error_deg": 0.0132
+        },
+        {
+          "seed": 7,
+          "passed": true,
+          "push_mm": 36.55,
+          "push_target": "active",
+          "push_index": 2,
+          "push_step": 7443,
+          "seconds": 29.83,
+          "max_error_mm": 0.069,
+          "clearance_mm": 479.75,
+          "drift_mm": 0.0,
+          "min_lift_mm": 90.28,
+          "min_grip_steps": 1595,
+          "yaw_error_deg": 0.0145
+        },
+        {
+          "seed": 8,
+          "passed": true,
+          "push_mm": 38.7,
+          "push_target": "placed",
+          "push_index": 0,
+          "push_step": 11006,
+          "seconds": 36.45,
+          "max_error_mm": 0.064,
+          "clearance_mm": 479.75,
+          "drift_mm": 0.0,
+          "min_lift_mm": 89.84,
+          "min_grip_steps": 1596,
+          "yaw_error_deg": 0.0177
+        },
+        {
+          "seed": 9,
+          "passed": true,
+          "push_mm": 42.33,
+          "push_target": "active",
+          "push_index": 0,
+          "push_step": 160,
+          "seconds": 29.83,
+          "max_error_mm": 0.065,
+          "clearance_mm": 479.75,
+          "drift_mm": 0.0,
+          "min_lift_mm": 90.03,
+          "min_grip_steps": 1595,
+          "yaw_error_deg": 0.0179
+        }
+      ]
+    },
+    "marker_insert": {
+      "passed": 10,
+      "rate": 1.0,
+      "warnings": 0,
+      "runs": [
+        {
+          "seed": 0,
+          "passed": true,
+          "seconds": 16.03,
+          "max_error_mm": 0.03,
+          "clearance_mm": 287.24,
+          "drift_mm": 0.0,
+          "min_lift_mm": 227.11,
+          "min_grip_steps": 1948,
+          "insertion_steps": [
+            2901,
+            6821
+          ],
+          "upright": 2
+        },
+        {
+          "seed": 1,
+          "passed": true,
+          "seconds": 16.03,
+          "max_error_mm": 0.026,
+          "clearance_mm": 287.23,
+          "drift_mm": 0.0,
+          "min_lift_mm": 227.03,
+          "min_grip_steps": 1948,
+          "insertion_steps": [
+            2901,
+            6821
+          ],
+          "upright": 2
+        },
+        {
+          "seed": 2,
+          "passed": true,
+          "seconds": 16.03,
+          "max_error_mm": 0.034,
+          "clearance_mm": 287.24,
+          "drift_mm": 0.0,
+          "min_lift_mm": 227.11,
+          "min_grip_steps": 1948,
+          "insertion_steps": [
+            2901,
+            6821
+          ],
+          "upright": 2
+        },
+        {
+          "seed": 3,
+          "passed": true,
+          "seconds": 16.03,
+          "max_error_mm": 0.027,
+          "clearance_mm": 287.24,
+          "drift_mm": 0.0,
+          "min_lift_mm": 227.09,
+          "min_grip_steps": 1948,
+          "insertion_steps": [
+            2901,
+            6821
+          ],
+          "upright": 2
+        },
+        {
+          "seed": 4,
+          "passed": true,
+          "seconds": 16.03,
+          "max_error_mm": 0.029,
+          "clearance_mm": 287.24,
+          "drift_mm": 0.0,
+          "min_lift_mm": 227.0,
+          "min_grip_steps": 1948,
+          "insertion_steps": [
+            2901,
+            6821
+          ],
+          "upright": 2
+        },
+        {
+          "seed": 5,
+          "passed": true,
+          "seconds": 16.03,
+          "max_error_mm": 0.028,
+          "clearance_mm": 287.24,
+          "drift_mm": 0.0,
+          "min_lift_mm": 227.04,
+          "min_grip_steps": 1948,
+          "insertion_steps": [
+            2901,
+            6821
+          ],
+          "upright": 2
+        },
+        {
+          "seed": 6,
+          "passed": true,
+          "seconds": 16.03,
+          "max_error_mm": 0.029,
+          "clearance_mm": 287.24,
+          "drift_mm": 0.0,
+          "min_lift_mm": 227.14,
+          "min_grip_steps": 1948,
+          "insertion_steps": [
+            2901,
+            6821
+          ],
+          "upright": 2
+        },
+        {
+          "seed": 7,
+          "passed": true,
+          "seconds": 16.03,
+          "max_error_mm": 0.034,
+          "clearance_mm": 287.24,
+          "drift_mm": 0.0,
+          "min_lift_mm": 227.03,
+          "min_grip_steps": 1948,
+          "insertion_steps": [
+            2901,
+            6821
+          ],
+          "upright": 2
+        },
+        {
+          "seed": 8,
+          "passed": true,
+          "seconds": 16.03,
+          "max_error_mm": 0.029,
+          "clearance_mm": 287.23,
+          "drift_mm": 0.0,
+          "min_lift_mm": 227.03,
+          "min_grip_steps": 1948,
+          "insertion_steps": [
+            2901,
+            6821
+          ],
+          "upright": 2
+        },
+        {
+          "seed": 9,
+          "passed": true,
+          "seconds": 16.03,
+          "max_error_mm": 0.026,
+          "clearance_mm": 287.24,
+          "drift_mm": 0.0,
+          "min_lift_mm": 227.03,
+          "min_grip_steps": 1948,
+          "insertion_steps": [
+            2901,
+            6821
+          ],
+          "upright": 2
+        }
+      ]
+    },
+    "airpods_insert": {
+      "passed": 10,
+      "rate": 1.0,
+      "warnings": 0,
+      "runs": [
+        {
+          "seed": 0,
+          "passed": true,
+          "seconds": 8.19,
+          "max_error_mm": 0.036,
+          "clearance_mm": 303.26,
+          "drift_mm": 0.0,
+          "min_lift_mm": 172.31,
+          "min_grip_steps": 1946,
+          "tilt_deg": 0.0321,
+          "yaw_error_deg": 0.0007
+        },
+        {
+          "seed": 1,
+          "passed": true,
+          "seconds": 8.19,
+          "max_error_mm": 0.046,
+          "clearance_mm": 292.25,
+          "drift_mm": 0.0,
+          "min_lift_mm": 172.26,
+          "min_grip_steps": 1946,
+          "tilt_deg": 0.0321,
+          "yaw_error_deg": 0.0004
+        },
+        {
+          "seed": 2,
+          "passed": true,
+          "seconds": 8.19,
+          "max_error_mm": 0.039,
+          "clearance_mm": 292.29,
+          "drift_mm": 0.0,
+          "min_lift_mm": 172.11,
+          "min_grip_steps": 1946,
+          "tilt_deg": 0.0321,
+          "yaw_error_deg": 0.0015
+        },
+        {
+          "seed": 3,
+          "passed": true,
+          "seconds": 8.19,
+          "max_error_mm": 0.048,
+          "clearance_mm": 287.05,
+          "drift_mm": 0.0,
+          "min_lift_mm": 172.18,
+          "min_grip_steps": 1946,
+          "tilt_deg": 0.0321,
+          "yaw_error_deg": 0.0009
+        },
+        {
+          "seed": 4,
+          "passed": true,
+          "seconds": 8.19,
+          "max_error_mm": 0.038,
+          "clearance_mm": 314.22,
+          "drift_mm": 0.0,
+          "min_lift_mm": 172.11,
+          "min_grip_steps": 1946,
+          "tilt_deg": 0.0321,
+          "yaw_error_deg": 0.0005
+        },
+        {
+          "seed": 5,
+          "passed": true,
+          "seconds": 8.19,
+          "max_error_mm": 0.04,
+          "clearance_mm": 302.35,
+          "drift_mm": 0.0,
+          "min_lift_mm": 172.18,
+          "min_grip_steps": 1946,
+          "tilt_deg": 0.0321,
+          "yaw_error_deg": 0.0006
+        },
+        {
+          "seed": 6,
+          "passed": true,
+          "seconds": 8.19,
+          "max_error_mm": 0.043,
+          "clearance_mm": 300.65,
+          "drift_mm": 0.0,
+          "min_lift_mm": 172.18,
+          "min_grip_steps": 1946,
+          "tilt_deg": 0.0321,
+          "yaw_error_deg": 0.0003
+        },
+        {
+          "seed": 7,
+          "passed": true,
+          "seconds": 8.19,
+          "max_error_mm": 0.026,
+          "clearance_mm": 295.95,
+          "drift_mm": 0.0,
+          "min_lift_mm": 172.05,
+          "min_grip_steps": 1946,
+          "tilt_deg": 0.0321,
+          "yaw_error_deg": 0.004
+        },
+        {
+          "seed": 8,
+          "passed": true,
+          "seconds": 8.19,
+          "max_error_mm": 0.043,
+          "clearance_mm": 288.06,
+          "drift_mm": 0.0,
+          "min_lift_mm": 172.22,
+          "min_grip_steps": 1946,
+          "tilt_deg": 0.0321,
+          "yaw_error_deg": 0.0012
+        },
+        {
+          "seed": 9,
+          "passed": true,
+          "seconds": 8.19,
+          "max_error_mm": 0.033,
+          "clearance_mm": 310.34,
+          "drift_mm": 0.0,
+          "min_lift_mm": 172.12,
+          "min_grip_steps": 1946,
+          "tilt_deg": 0.0321,
+          "yaw_error_deg": 0.0018
+        }
+      ]
+    },
+    "rubiks_turn": {
+      "passed": 10,
+      "rate": 1.0,
+      "warnings": 0,
+      "runs": [
+        {
+          "seed": 0,
+          "passed": true,
+          "seconds": 5.91,
+          "max_error_mm": 0.106,
+          "clearance_mm": 104.14,
+          "drift_mm": 1e-06,
+          "degrees": 90.511,
+          "dual_steps": 1020,
+          "initial_deg": -90.0,
+          "remaining_deg": 0.511
+        },
+        {
+          "seed": 1,
+          "passed": true,
+          "seconds": 5.91,
+          "max_error_mm": 0.062,
+          "clearance_mm": 104.01,
+          "drift_mm": 1e-06,
+          "degrees": 90.512,
+          "dual_steps": 1020,
+          "initial_deg": -90.0,
+          "remaining_deg": 0.512
+        },
+        {
+          "seed": 2,
+          "passed": true,
+          "seconds": 5.91,
+          "max_error_mm": 0.348,
+          "clearance_mm": 103.71,
+          "drift_mm": 1e-06,
+          "degrees": 90.499,
+          "dual_steps": 1020,
+          "initial_deg": -90.0,
+          "remaining_deg": 0.499
+        },
+        {
+          "seed": 3,
+          "passed": true,
+          "seconds": 5.91,
+          "max_error_mm": 0.647,
+          "clearance_mm": 103.43,
+          "drift_mm": 1e-06,
+          "degrees": 90.495,
+          "dual_steps": 1020,
+          "initial_deg": -90.0,
+          "remaining_deg": 0.495
+        },
+        {
+          "seed": 4,
+          "passed": true,
+          "seconds": 5.91,
+          "max_error_mm": 0.761,
+          "clearance_mm": 104.75,
+          "drift_mm": 1e-06,
+          "degrees": 90.486,
+          "dual_steps": 977,
+          "initial_deg": -90.0,
+          "remaining_deg": 0.486
+        },
+        {
+          "seed": 5,
+          "passed": true,
+          "seconds": 5.91,
+          "max_error_mm": 0.472,
+          "clearance_mm": 104.48,
+          "drift_mm": 1e-06,
+          "degrees": 90.516,
+          "dual_steps": 1020,
+          "initial_deg": -90.0,
+          "remaining_deg": 0.516
+        },
+        {
+          "seed": 6,
+          "passed": true,
+          "seconds": 5.91,
+          "max_error_mm": 0.013,
+          "clearance_mm": 104.07,
+          "drift_mm": 1e-06,
+          "degrees": 90.52,
+          "dual_steps": 1020,
+          "initial_deg": -90.0,
+          "remaining_deg": 0.52
+        },
+        {
+          "seed": 7,
+          "passed": true,
+          "seconds": 5.91,
+          "max_error_mm": 0.109,
+          "clearance_mm": 104.15,
+          "drift_mm": 1e-06,
+          "degrees": 90.512,
+          "dual_steps": 1020,
+          "initial_deg": -90.0,
+          "remaining_deg": 0.512
+        },
+        {
+          "seed": 8,
+          "passed": true,
+          "seconds": 5.91,
+          "max_error_mm": 0.263,
+          "clearance_mm": 103.8,
+          "drift_mm": 1e-06,
+          "degrees": 90.516,
+          "dual_steps": 1020,
+          "initial_deg": -90.0,
+          "remaining_deg": 0.516
+        },
+        {
+          "seed": 9,
+          "passed": true,
+          "seconds": 5.91,
+          "max_error_mm": 0.589,
+          "clearance_mm": 104.6,
+          "drift_mm": 1e-06,
+          "degrees": 90.509,
+          "dual_steps": 1020,
+          "initial_deg": -90.0,
+          "remaining_deg": 0.509
+        }
+      ]
+    }
+  }
+}

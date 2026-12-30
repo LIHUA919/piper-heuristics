@@ -1,0 +1,181 @@
+{
+  "jepa_arrange": {
+    "passed": 500,
+    "trials": 500,
+    "rate": 1.0,
+    "warnings": 0,
+    "failures": {},
+    "trials_with_final_error": 500,
+    "worst_final_error_mm": 0.124,
+    "worst_seed": 2729895073912624,
+    "clearance_mm": {
+      "min": 479.75,
+      "max": 479.75
+    },
+    "min_grip_steps": {
+      "min": 1587,
+      "max": 1598
+    },
+    "min_lift_mm": {
+      "min": 89.8,
+      "max": 93.62
+    },
+    "drift_mm": {
+      "min": 0.0,
+      "max": 0.0
+    },
+    "yaw_error_deg": {
+      "min": 0.008,
+      "max": 0.0272
+    },
+    "seconds": {
+      "min": 29.23,
+      "max": 29.23
+    }
+  },
+  "jepa_perturb": {
+    "passed": 500,
+    "trials": 500,
+    "rate": 1.0,
+    "warnings": 0,
+    "failures": {},
+    "trials_with_final_error": 500,
+    "worst_final_error_mm": 0.131,
+    "worst_seed": 8664454901258571,
+    "clearance_mm": {
+      "min": 479.75,
+      "max": 479.76
+    },
+    "min_grip_steps": {
+      "min": 1587,
+      "max": 1598
+    },
+    "min_lift_mm": {
+      "min": 89.79,
+      "max": 95.01
+    },
+    "push_mm": {
+      "min": 29.81,
+      "max": 42.25
+    },
+    "drift_mm": {
+      "min": 0.0,
+      "max": 0.0
+    },
+    "yaw_error_deg": {
+      "min": 0.0062,
+      "max": 0.0579
+    },
+    "seconds": {
+      "min": 29.83,
+      "max": 36.45
+    },
+    "push_targets": {
+      "active": 240,
+      "placed": 260
+    }
+  },
+  "marker_insert": {
+    "passed": 500,
+    "trials": 500,
+    "rate": 1.0,
+    "warnings": 0,
+    "failures": {},
+    "trials_with_final_error": 500,
+    "worst_final_error_mm": 0.078,
+    "worst_seed": 8254526177748991,
+    "clearance_mm": {
+      "min": 287.22,
+      "max": 287.25
+    },
+    "min_grip_steps": {
+      "min": 1948,
+      "max": 1948
+    },
+    "min_lift_mm": {
+      "min": 226.96,
+      "max": 227.17
+    },
+    "drift_mm": {
+      "min": 0.0,
+      "max": 0.0
+    },
+    "seconds": {
+      "min": 16.03,
+      "max": 16.03
+    },
+    "ordered_insertions": 500
+  },
+  "airpods_insert": {
+    "passed": 500,
+    "trials": 500,
+    "rate": 1.0,
+    "warnings": 0,
+    "failures": {},
+    "trials_with_final_error": 500,
+    "worst_final_error_mm": 0.051,
+    "worst_seed": 6213551501602282,
+    "clearance_mm": {
+      "min": 284.12,
+      "max": 315.3
+    },
+    "min_grip_steps": {
+      "min": 1946,
+      "max": 1946
+    },
+    "min_lift_mm": {
+      "min": 171.96,
+      "max": 172.34
+    },
+    "drift_mm": {
+      "min": 0.0,
+      "max": 0.0
+    },
+    "tilt_deg": {
+      "min": 0.0321,
+      "max": 0.0321
+    },
+    "yaw_error_deg": {
+      "min": 0.0,
+      "max": 0.0059
+    },
+    "seconds": {
+      "min": 8.19,
+      "max": 8.19
+    }
+  },
+  "rubiks_turn": {
+    "passed": 500,
+    "trials": 500,
+    "rate": 1.0,
+    "warnings": 0,
+    "failures": {},
+    "trials_with_final_error": 500,
+    "worst_final_error_mm": 0.919,
+    "worst_seed": 8162498222734848,
+    "clearance_mm": {
+      "min": 103.19,
+      "max": 104.81
+    },
+    "dual_steps": {
+      "min": 852,
+      "max": 1020
+    },
+    "drift_mm": {
+      "min": 1e-06,
+      "max": 1e-06
+    },
+    "remaining_deg": {
+      "min": 0.458,
+      "max": 0.527
+    },
+    "degrees": {
+      "min": 90.458,
+      "max": 90.527
+    },
+    "seconds": {
+      "min": 5.91,
+      "max": 5.91
+    }
+  }
+}

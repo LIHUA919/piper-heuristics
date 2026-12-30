@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+film/build/
+film/traces/
+film/preview/
+quick.json
+new-holdout/
+*.log

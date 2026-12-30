@@ -1,0 +1,297 @@
+{
+  "task": "jepa_perturb",
+  "row": 295,
+  "seed": 553286983752643,
+  "timestep": 0.002,
+  "record": {
+    "seed": 553286983752643,
+    "passed": true,
+    "push_mm": 41.19,
+    "push_target": "active",
+    "push_index": 0,
+    "push_step": 147,
+    "seconds": 29.83,
+    "max_error_mm": 0.06,
+    "clearance_mm": 479.75,
+    "drift_mm": 0.0,
+    "min_lift_mm": 89.93,
+    "min_grip_steps": 1595,
+    "yaw_error_deg": 0.0179
+  },
+  "goals": [
+    [
+      -0.1185,
+      -0.112,
+      0.005,
+      0.021,
+      0.0125,
+      -1.5707963267948966
+    ],
+    [
+      -0.0395,
+      -0.112,
+      0.005,
+      -0.0015,
+      0.0,
+      0.0
+    ],
+    [
+      0.0395,
+      -0.112,
+      0.005,
+      -0.023,
+      -0.019,
+      1.5707963267948966
+    ],
+    [
+      0.1185,
+      -0.112,
+      0.005,
+      0.0,
+      -0.015,
+      0.0
+    ]
+  ],
+  "phases": [
+    {
+      "step": 0,
+      "seconds": 0.0,
+      "phase": "approach",
+      "item": 0
+    },
+    {
+      "step": 520,
+      "seconds": 1.04,
+      "phase": "recover",
+      "item": 0
+    },
+    {
+      "step": 820,
+      "seconds": 1.64,
+      "phase": "move",
+      "item": 0
+    },
+    {
+      "step": 1235,
+      "seconds": 2.47,
+      "phase": "grasp",
+      "item": 0
+    },
+    {
+      "step": 1390,
+      "seconds": 2.78,
+      "phase": "lift",
+      "item": 0
+    },
+    {
+      "step": 1760,
+      "seconds": 3.52,
+      "phase": "move",
+      "item": 0
+    },
+    {
+      "step": 2600,
+      "seconds": 5.2,
+      "phase": "place",
+      "item": 0
+    },
+    {
+      "step": 2890,
+      "seconds": 5.78,
+      "phase": "release",
+      "item": 0
+    },
+    {
+      "step": 3020,
+      "seconds": 6.04,
+      "phase": "move",
+      "item": 0
+    },
+    {
+      "step": 3370,
+      "seconds": 6.74,
+      "phase": "retract",
+      "item": 0
+    },
+    {
+      "step": 3910,
+      "seconds": 7.82,
+      "phase": "approach",
+      "item": 1
+    },
+    {
+      "step": 4430,
+      "seconds": 8.86,
+      "phase": "move",
+      "item": 1
+    },
+    {
+      "step": 4845,
+      "seconds": 9.69,
+      "phase": "grasp",
+      "item": 1
+    },
+    {
+      "step": 5000,
+      "seconds": 10.0,
+      "phase": "lift",
+      "item": 1
+    },
+    {
+      "step": 5370,
+      "seconds": 10.74,
+      "phase": "move",
+      "item": 1
+    },
+    {
+      "step": 6210,
+      "seconds": 12.42,
+      "phase": "place",
+      "item": 1
+    },
+    {
+      "step": 6500,
+      "seconds": 13.0,
+      "phase": "release",
+      "item": 1
+    },
+    {
+      "step": 6630,
+      "seconds": 13.26,
+      "phase": "move",
+      "item": 1
+    },
+    {
+      "step": 6980,
+      "seconds": 13.96,
+      "phase": "retract",
+      "item": 1
+    },
+    {
+      "step": 7520,
+      "seconds": 15.04,
+      "phase": "approach",
+      "item": 2
+    },
+    {
+      "step": 8040,
+      "seconds": 16.08,
+      "phase": "move",
+      "item": 2
+    },
+    {
+      "step": 8455,
+      "seconds": 16.91,
+      "phase": "grasp",
+      "item": 2
+    },
+    {
+      "step": 8610,
+      "seconds": 17.22,
+      "phase": "lift",
+      "item": 2
+    },
+    {
+      "step": 8980,
+      "seconds": 17.96,
+      "phase": "move",
+      "item": 2
+    },
+    {
+      "step": 9820,
+      "seconds": 19.64,
+      "phase": "place",
+      "item": 2
+    },
+    {
+      "step": 10110,
+      "seconds": 20.22,
+      "phase": "release",
+      "item": 2
+    },
+    {
+      "step": 10240,
+      "seconds": 20.48,
+      "phase": "move",
+      "item": 2
+    },
+    {
+      "step": 10590,
+      "seconds": 21.18,
+      "phase": "retract",
+      "item": 2
+    },
+    {
+      "step": 11130,
+      "seconds": 22.26,
+      "phase": "approach",
+      "item": 3
+    },
+    {
+      "step": 11650,
+      "seconds": 23.3,
+      "phase": "move",
+      "item": 3
+    },
+    {
+      "step": 12065,
+      "seconds": 24.13,
+      "phase": "grasp",
+      "item": 3
+    },
+    {
+      "step": 12220,
+      "seconds": 24.44,
+      "phase": "lift",
+      "item": 3
+    },
+    {
+      "step": 12590,
+      "seconds": 25.18,
+      "phase": "move",
+      "item": 3
+    },
+    {
+      "step": 13430,
+      "seconds": 26.86,
+      "phase": "place",
+      "item": 3
+    },
+    {
+      "step": 13720,
+      "seconds": 27.44,
+      "phase": "release",
+      "item": 3
+    },
+    {
+      "step": 13850,
+      "seconds": 27.7,
+      "phase": "move",
+      "item": 3
+    },
+    {
+      "step": 14200,
+      "seconds": 28.4,
+      "phase": "retract",
+      "item": 3
+    },
+    {
+      "step": 14740,
+      "seconds": 29.48,
+      "phase": "done",
+      "item": 3
+    }
+  ],
+  "policy_sha256": "d48df1956c85b2e67059f6a2d30d6761de1eb7ce440c62eef3773f30765366f8",
+  "push": {
+    "letter": "J",
+    "step": 147,
+    "seconds": 0.294,
+    "duration": 0.11,
+    "delta_mm": [
+      -2.0458786010189924,
+      41.14147687952723
+    ],
+    "final_error_mm": 0.05971913173691292
+  }
+}

@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:01,950
+Watch the green E.
+
+2
+00:00:01,950 --> 00:00:03,000
+E shifts 40.53 mm.
+
+3
+00:00:03,000 --> 00:00:06,000
+The right arm finishes placing A.
+
+4
+00:00:06,000 --> 00:00:10,000
+The left arm returns
+and picks up E a second time.
+
+5
+00:00:10,000 --> 00:00:12,500
+E lands 0.043 mm from its target.
+
+6
+00:00:12,500 --> 00:00:15,500
+One Python policy. 3,658 bytes.
+No neural networks or demonstrations.
+
+7
+00:00:15,500 --> 00:00:19,500
+Task 1. Arrange the letters to spell JEPA.
+
+8
+00:00:19,500 --> 00:00:21,500
+Task 2. A push moves J before pickup.
+
+9
+00:00:21,500 --> 00:00:24,500
+The left gripper adjusts its reach.
+
+10
+00:00:24,500 --> 00:00:29,500
+Task 3. Place two markers upright in a cup.
+
+11
+00:00:29,500 --> 00:00:34,500
+Task 4. Seat an earbud in the right socket.
+
+12
+00:00:34,500 --> 00:00:39,500
+Task 5. Hold the cube steady
+and turn the right layer.
+
+13
+00:00:39,500 --> 00:00:44,000
+2,500 of 2,500 held-out simulation trials passed.
+500 per task. Zero solver warnings.

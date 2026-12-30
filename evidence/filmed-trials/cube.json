@@ -1,0 +1,64 @@
+{
+  "task": "rubiks_turn",
+  "row": 1,
+  "seed": 7869023101207421,
+  "timestep": 0.002,
+  "record": {
+    "seed": 7869023101207421,
+    "passed": true,
+    "seconds": 5.91,
+    "max_error_mm": 0.194,
+    "clearance_mm": 104.23,
+    "drift_mm": 1e-06,
+    "degrees": 90.514,
+    "dual_steps": 1020,
+    "initial_deg": -90.0,
+    "remaining_deg": 0.514
+  },
+  "goals": [
+    [
+      0,
+      0,
+      0.17
+    ]
+  ],
+  "phases": [
+    {
+      "step": 0,
+      "seconds": 0.0,
+      "phase": "move",
+      "item": 0
+    },
+    {
+      "step": 760,
+      "seconds": 1.52,
+      "phase": "grasp",
+      "item": 0
+    },
+    {
+      "step": 940,
+      "seconds": 1.88,
+      "phase": "turn",
+      "item": 0
+    },
+    {
+      "step": 1960,
+      "seconds": 3.92,
+      "phase": "release",
+      "item": 0
+    },
+    {
+      "step": 2260,
+      "seconds": 4.52,
+      "phase": "move",
+      "item": 0
+    },
+    {
+      "step": 2780,
+      "seconds": 5.56,
+      "phase": "done",
+      "item": 0
+    }
+  ],
+  "policy_sha256": "d48df1956c85b2e67059f6a2d30d6761de1eb7ce440c62eef3773f30765366f8"
+}

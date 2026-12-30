@@ -1,0 +1,150 @@
+{
+  "task": "marker_insert",
+  "row": 2,
+  "seed": 3464665620272741,
+  "timestep": 0.002,
+  "record": {
+    "seed": 3464665620272741,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  "goals": [
+    [
+      -0.017,
+      0,
+      0.066
+    ],
+    [
+      0.017,
+      0,
+      0.066
+    ]
+  ],
+  "phases": [
+    {
+      "step": 0,
+      "seconds": 0.0,
+      "phase": "approach",
+      "item": 0
+    },
+    {
+      "step": 520,
+      "seconds": 1.04,
+      "phase": "move",
+      "item": 0
+    },
+    {
+      "step": 935,
+      "seconds": 1.87,
+      "phase": "grasp",
+      "item": 0
+    },
+    {
+      "step": 1090,
+      "seconds": 2.18,
+      "phase": "lift",
+      "item": 0
+    },
+    {
+      "step": 1460,
+      "seconds": 2.92,
+      "phase": "move",
+      "item": 0
+    },
+    {
+      "step": 2610,
+      "seconds": 5.22,
+      "phase": "place",
+      "item": 0
+    },
+    {
+      "step": 2900,
+      "seconds": 5.8,
+      "phase": "release",
+      "item": 0
+    },
+    {
+      "step": 3030,
+      "seconds": 6.06,
+      "phase": "move",
+      "item": 0
+    },
+    {
+      "step": 3380,
+      "seconds": 6.76,
+      "phase": "retract",
+      "item": 0
+    },
+    {
+      "step": 3920,
+      "seconds": 7.84,
+      "phase": "approach",
+      "item": 1
+    },
+    {
+      "step": 4440,
+      "seconds": 8.88,
+      "phase": "move",
+      "item": 1
+    },
+    {
+      "step": 4855,
+      "seconds": 9.71,
+      "phase": "grasp",
+      "item": 1
+    },
+    {
+      "step": 5010,
+      "seconds": 10.02,
+      "phase": "lift",
+      "item": 1
+    },
+    {
+      "step": 5380,
+      "seconds": 10.76,
+      "phase": "move",
+      "item": 1
+    },
+    {
+      "step": 6530,
+      "seconds": 13.06,
+      "phase": "place",
+      "item": 1
+    },
+    {
+      "step": 6820,
+      "seconds": 13.64,
+      "phase": "release",
+      "item": 1
+    },
+    {
+      "step": 6950,
+      "seconds": 13.9,
+      "phase": "move",
+      "item": 1
+    },
+    {
+      "step": 7300,
+      "seconds": 14.6,
+      "phase": "retract",
+      "item": 1
+    },
+    {
+      "step": 7840,
+      "seconds": 15.68,
+      "phase": "done",
+      "item": 1
+    }
+  ],
+  "policy_sha256": "d48df1956c85b2e67059f6a2d30d6761de1eb7ce440c62eef3773f30765366f8"
+}

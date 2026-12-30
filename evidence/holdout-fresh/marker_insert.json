@@ -1,0 +1,7502 @@
+[
+  {
+    "seed": 7225792357630910,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.08,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8887877033530146,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.021,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.99,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3464665620272741,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8574608226689626,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.024,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4482174534822352,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 206161397186402,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.07,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3861952952885041,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5907087994043289,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.037,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.13,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8192102774530752,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.023,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6803009247595356,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.043,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.14,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 737428052990039,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3748406421126711,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.025,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7402785820376050,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.041,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7256387821882663,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.029,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1539013220420030,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4470156281365489,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2841335320759543,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.025,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7291053588570169,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.026,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 100817403823841,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.039,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4723747185241965,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.029,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.1,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1704831293705146,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.02,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.07,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 175586314661237,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8603926465532918,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.14,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6438536171373134,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2091200031625877,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.029,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.11,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8254526177748991,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.078,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.11,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8674324505770372,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.02,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2063171386682763,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.024,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5412867244700490,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.037,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2213531937763210,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5068337906145836,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4837661861929170,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7293208399923169,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.037,
+    "clearance_mm": 287.25,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5438349081792053,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.025,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2650157224826252,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3264382229337859,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.021,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.97,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6311693282744839,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7118089072557658,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.035,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.99,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4469042707390634,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.11,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3135365883585780,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8480694472883144,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.13,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8498939943617976,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7404878383713979,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5508126141002284,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.022,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.97,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 9001895329091242,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.041,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.14,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3362415517622401,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.11,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6527988717901462,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.14,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2096717855037579,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.025,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6482383659684385,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.023,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2836012136433101,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.07,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1180410897892537,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.1,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1194026233034865,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.026,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5074662861405659,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.96,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5959429480208761,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.14,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3317739346258406,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.11,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1640049290707320,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.08,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 554097749152061,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.026,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.99,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6922144742825030,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.17,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8967298490734201,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.97,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4400730110009316,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.02,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8145526923975806,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.07,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4584881161858380,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.024,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6337225850837697,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.038,
+    "clearance_mm": 287.25,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.08,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6538489633837192,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.07,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4528252243241505,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.07,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1704203322663591,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.99,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6960582261809078,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3124517236502823,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5001470834016325,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.1,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5332239241644139,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.029,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3578417615826399,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5996542442430182,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.023,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8420624175901896,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.99,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6809576996826276,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.035,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.13,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 631513771535318,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.018,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.98,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 953585630386760,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.025,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6059858480729156,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.035,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.15,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7396878160383111,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7397705476065353,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.026,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2251032881634839,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4969814090921996,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3061363689246329,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.15,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8463589372140798,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8234097309383806,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.037,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3406967394499263,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5592886033593124,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8656708373588693,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.14,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8140119629282077,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2601410342028130,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.025,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4867349120709778,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.029,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4156585022513246,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.02,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.97,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4222454990535385,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.14,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6192779208313478,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.025,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.08,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5109786332356822,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.13,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 894040712436907,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.036,
+    "clearance_mm": 287.25,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.1,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8356847365164631,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.026,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.11,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1467966347851791,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.029,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.14,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2636070232192048,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.015,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.08,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1421015511267506,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.023,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2284938345829260,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.026,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3027619576391294,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.036,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.0,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7485671868404831,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3444274310557800,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1757196736294103,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.023,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.1,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5081584419437428,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.037,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.14,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2344375059324391,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.022,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 978041772214484,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.037,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3245149329066792,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.1,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7165950274467536,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.0,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4114945521219811,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.029,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.13,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4500113920808788,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.08,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3537303109566017,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.025,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.11,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8969806963432454,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.029,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2375967793123139,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.13,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6731964045384062,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.99,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4291397007765579,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.07,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1684418281619712,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.041,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1220969119820721,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.0,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3070366808164411,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.023,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1308126031007818,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.15,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3584412358033878,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.029,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2890759791936514,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.08,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2458952128541411,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.025,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.99,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3406369638167222,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.13,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5102112607550435,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7867947684562645,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.026,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3603991800436705,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3385828339222664,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.019,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 672851451993895,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.025,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7942619855842607,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.15,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4631028034862545,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.029,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1442677822160768,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.035,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.15,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1917332396324748,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.029,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.09,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3884245165899082,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7674705877279572,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.0,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5734315065478920,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4681856873645809,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1530757330851034,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.041,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.07,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6523532617423540,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6245376163861127,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.035,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 624081624896662,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.036,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 551423870076548,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.14,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1018333312267825,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.019,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.97,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4036588841938602,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2623941964084056,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.024,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8455690217725733,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6694822491386231,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.15,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2823312569412372,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.024,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.97,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 829073373224255,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.08,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6203207499556611,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.043,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4580834927845534,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.015,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6821102837796868,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1308021309016350,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.019,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5950403873501582,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.022,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7315119445278039,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.15,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1211411558046248,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.025,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7497021861871287,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8651507317316352,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.026,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 341330629678834,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.025,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.1,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6777279415701369,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.024,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.13,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8535627722854945,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5582718100284579,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.036,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.08,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1409137733512618,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.02,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.0,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2097254584813498,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.036,
+    "clearance_mm": 287.25,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.07,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4433638655447021,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5973532282288093,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.029,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5017346460360763,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.98,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5256148143295253,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.029,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7779612847288189,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 907806716945553,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.02,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4910584923092943,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.1,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1939394822906302,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.026,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2674117001541119,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.026,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5322977578285804,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4093431381111570,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.025,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.98,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1989200200751924,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2945072546246770,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.038,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.1,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7392495825707609,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3287519345022297,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.15,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 245871718545614,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.038,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.09,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5597454163112638,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4550221867069155,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 549192731372873,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7376200372576807,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4494378124285315,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.037,
+    "clearance_mm": 287.25,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.11,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5832452575727866,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.02,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.99,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3878659418583060,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2422986162158106,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.035,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2037759275216650,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.023,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4141023146203445,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.029,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.11,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4139723026174317,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2185120369903546,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.13,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7364859859837076,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.023,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3507275111617840,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.035,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4491870540837166,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.035,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2125812048025646,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.14,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 813026601015143,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.026,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.11,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8559925651557750,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.09,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4694809255470082,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.035,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.97,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8886160408257423,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.044,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7840910826215239,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.035,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 287970399297340,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8519632022391194,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.022,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2978919872362911,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2734416199265720,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.024,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4187484700456100,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.07,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6322452435016918,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 779813249589719,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3029286060631199,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8699187436805417,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.22,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.0,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1661466448148679,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.023,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2394232156008909,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1216824053918086,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2906599210125351,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2546905631788935,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.029,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5720095878595980,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.024,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.0,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2864408050015366,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.026,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.99,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4954954107534487,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.11,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2850001442929463,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.026,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.0,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8792487121819290,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.16,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5935229636171961,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6428746190795760,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.08,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6336850582706334,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.13,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7193947236781406,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.029,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.13,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5867871383392759,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3574036134344855,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2429576988044308,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.09,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5696736332788318,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.025,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 123989591433935,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7033765664502829,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.04,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3850853421506543,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.026,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 59722368888586,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2616528444215662,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6640698448146033,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.11,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 136665295825139,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4721322324022132,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.026,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5728758388424504,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3013564713799551,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3605086494905880,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.024,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 148310975888657,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.026,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.1,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8665419745933952,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.024,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2674298722793831,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.023,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7630888012968731,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.018,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.0,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5637286772439411,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.024,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5367441935469404,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.09,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2022463183074985,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.041,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 450725196807414,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3518337445938060,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.037,
+    "clearance_mm": 287.25,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.14,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3225717457835861,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6022660905610939,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.98,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6674156861357279,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.0,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7988649103081300,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.023,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1700734780541316,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.015,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.97,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3832170875445659,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.014,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8645412408112498,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.024,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.07,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4377761063091257,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2515599233527798,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.022,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.0,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8614553928443122,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.02,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.97,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3550586402938764,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2309233241646908,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3201883751312791,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3508280319889727,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.99,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1958212916492893,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.036,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4272111275282332,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.023,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1525537597566083,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.13,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4021724444581224,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.018,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.97,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5392540544841818,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8481413491574969,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.025,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5323549310737591,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.025,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2626535405998819,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.041,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.14,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4634331668399283,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.025,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 210191772022643,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.09,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2266739080362986,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2091571237281522,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6408239789851570,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6005465023618415,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.021,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.09,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7720134847713235,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.99,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6806469427455546,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.036,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6191995272858126,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.025,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.97,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1975902643309002,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.08,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7764733043793573,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.035,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.09,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 154414178224312,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.08,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8719196704069413,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1315040883890948,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.022,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3695879217334470,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.035,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.0,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7322552379372728,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6885675653454944,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.022,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3283539465052521,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.029,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7935222295810058,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7288652402528453,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.029,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4863345955294630,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.98,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4316031790841156,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.029,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8696842854472303,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.07,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5235514692693160,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2120161590776103,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.035,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.14,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4797488761355362,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4553405485123859,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.035,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.14,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 611487211951361,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1783754655118654,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1053086772431413,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.036,
+    "clearance_mm": 287.25,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3057353631702378,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.026,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5415263888700981,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2851306503004762,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.14,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6433078430746039,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1950258384801684,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.035,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6994212927658780,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.035,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2297260638221675,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5713205849924139,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.026,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.11,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2536262323962074,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.035,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6827224509694871,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2314906886145088,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.08,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 181693472324865,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.023,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6872158443897302,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.11,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2368129835282638,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4107700348985222,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.0,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3910846822768305,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8123752010602569,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.029,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8902325797021543,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3938518539640999,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.13,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2545539898632687,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.13,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 749205309957559,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8690745564836538,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.09,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2212520806001439,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.11,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6639032868895813,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1809338329832863,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.08,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8080499618859090,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1194114115813382,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.08,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7906360495244240,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 118157308622055,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.014,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.99,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3129029160323684,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.025,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4951271194415174,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3749195389042731,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1320366587340620,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2223644903509706,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.039,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5996763310917914,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.023,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.07,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7283893559662955,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5151931439202945,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.1,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 21839220423843,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.1,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7369064760444948,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.019,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2018094122666958,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2196677184627224,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1466243061506293,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.14,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8135070275722793,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.08,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7657402881453945,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.13,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1344246031415523,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.026,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.1,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1240377766909166,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.07,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7845535902035144,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1384593488557609,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 808100507520768,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.1,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 918560712611138,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4662133294333973,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.035,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.14,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5521915628701307,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7898196719088592,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.023,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.1,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 908436174071232,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.021,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.99,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7613835881012061,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5439979101661135,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1353568998926711,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2602774148335628,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.026,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7510803234899730,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 840215418408234,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4582661704606430,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.029,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 873851320012629,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2087984905595266,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.037,
+    "clearance_mm": 287.25,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2114740093541555,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.029,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8946902331477376,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.024,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8893148271238306,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2137390530497768,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.024,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6159143812606751,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.021,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.98,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3912131743564586,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.09,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7647353831755183,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.019,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.09,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5330007858333105,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.13,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8905782398428957,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5907178323736414,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2465657793869115,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.022,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5673122247026537,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2622613575026573,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.13,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 150923491071130,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7201943101847398,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3706416042248723,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.018,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.97,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1044924509101673,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.036,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8438674080381706,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3363708210127683,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.023,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.0,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 355297741849640,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.07,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3483145863706718,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6160256503737989,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.07,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6201952555827191,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.037,
+    "clearance_mm": 287.25,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.14,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 601664366462873,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.038,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8916896261495296,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.025,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 970838748214238,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.026,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.96,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7570193679835939,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6217697444809464,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.025,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.98,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 248262447815641,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.07,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5271256380749944,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5994942359424064,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7163733215960422,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.037,
+    "clearance_mm": 287.25,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.07,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2760273179241350,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.024,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7871085227455058,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.024,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.0,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5279745997813897,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.019,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.97,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5716456976883481,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.02,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 308150562404203,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.07,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7253994733650519,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.037,
+    "clearance_mm": 287.25,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.15,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6418385445010034,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.029,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1385775097127647,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5369687677288891,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.024,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.11,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6686319600680842,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.036,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1105879783747802,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2400469055528085,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6416585559513114,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7815561878850493,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5569871066023937,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.022,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2591543850983840,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1045210047985024,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3292209574424206,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.039,
+    "clearance_mm": 287.25,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.14,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6678994708860171,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.07,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5903853626293011,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8249409392439464,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.038,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.08,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7717758207006316,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7285588555339019,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.038,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.0,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3258484326117719,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3770182740286019,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.11,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3863082863881505,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7828770392363601,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8115175114677049,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.11,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4206401101701988,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.017,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.97,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2813443613224969,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.023,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1242826990390847,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5152619282717706,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4702293656537483,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8869042779272904,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.023,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8685721769326172,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 896649746712409,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2289068795098085,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.07,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5118900586403301,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4568490857573555,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.039,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4888296305065050,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2108580347520627,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.026,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.07,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2086747015309165,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.08,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3618077969109374,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.019,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.0,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 467108267706630,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7850133473697338,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5515105725547224,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8756707307137658,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.07,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8473789082385670,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8142120486735616,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5470856109193209,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.037,
+    "clearance_mm": 287.25,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.13,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2727540470149176,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 598332157922748,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.026,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.07,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7959334854650564,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.13,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8235989850885709,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.13,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4517233133971597,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.96,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5860337368290852,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5240727689417145,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4707550323244493,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6642831176621935,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.03,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1903629075970242,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.022,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3709980862861339,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.019,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.07,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3990179591501204,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.037,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7006560023683964,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.029,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6548665268853165,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1330945253184389,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4064941659954807,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.036,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.09,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7679142997407412,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.15,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 237327803928533,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.019,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.97,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7643946908960073,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.12,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 426253448162590,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4967547149854636,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.035,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.09,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4581514643578654,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.025,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8981134239011178,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.15,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3191423089104333,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.09,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4410549226234061,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.036,
+    "clearance_mm": 287.25,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6947976686278629,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.017,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.0,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2939006989843311,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.024,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8139210182460367,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.029,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.07,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7338112300542968,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1881935543228582,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.036,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.16,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5230431461082475,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.1,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5478756945804961,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 627504435081125,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5852260983880499,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.021,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4454092961655770,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.08,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1759000180843982,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1533526960234508,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.019,
+    "clearance_mm": 287.22,
+    "drift_mm": 0.0,
+    "min_lift_mm": 226.99,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7688083862204492,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5331314935535096,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.034,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7673548633894421,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.13,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4278161911066337,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.036,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.09,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 4273138011468811,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 927687326495597,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.05,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6005367497518093,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.02,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.0,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8588276310039696,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.025,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.04,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6725268307543853,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.03,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.07,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 2091017618926037,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.027,
+    "clearance_mm": 287.23,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5032031563375276,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8152127879585813,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.06,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 1093002830474025,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.035,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 3390248945703426,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.033,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.15,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 6543550310854227,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.028,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.01,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 8617939564441022,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.02,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 7272037419101167,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.032,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.14,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  },
+  {
+    "seed": 5632670362553182,
+    "passed": true,
+    "seconds": 16.03,
+    "max_error_mm": 0.031,
+    "clearance_mm": 287.24,
+    "drift_mm": 0.0,
+    "min_lift_mm": 227.08,
+    "min_grip_steps": 1948,
+    "insertion_steps": [
+      2901,
+      6821
+    ],
+    "upright": 2
+  }
+]

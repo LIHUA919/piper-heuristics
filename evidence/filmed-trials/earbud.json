@@ -1,0 +1,89 @@
+{
+  "task": "airpods_insert",
+  "row": 4,
+  "seed": 6927893925410391,
+  "timestep": 0.002,
+  "record": {
+    "seed": 6927893925410391,
+    "passed": true,
+    "seconds": 8.19,
+    "max_error_mm": 0.039,
+    "clearance_mm": 300.96,
+    "drift_mm": 0.0,
+    "min_lift_mm": 172.14,
+    "min_grip_steps": 1946,
+    "tilt_deg": 0.0321,
+    "yaw_error_deg": 0.0007
+  },
+  "goals": [
+    [
+      0.14682070806529773,
+      -0.012210848933552154,
+      0.035,
+      -0.011008150146652358
+    ]
+  ],
+  "phases": [
+    {
+      "step": 0,
+      "seconds": 0.0,
+      "phase": "approach",
+      "item": 0
+    },
+    {
+      "step": 520,
+      "seconds": 1.04,
+      "phase": "move",
+      "item": 0
+    },
+    {
+      "step": 935,
+      "seconds": 1.87,
+      "phase": "grasp",
+      "item": 0
+    },
+    {
+      "step": 1090,
+      "seconds": 2.18,
+      "phase": "lift",
+      "item": 0
+    },
+    {
+      "step": 1460,
+      "seconds": 2.92,
+      "phase": "move",
+      "item": 0
+    },
+    {
+      "step": 2610,
+      "seconds": 5.22,
+      "phase": "place",
+      "item": 0
+    },
+    {
+      "step": 2900,
+      "seconds": 5.8,
+      "phase": "release",
+      "item": 0
+    },
+    {
+      "step": 3030,
+      "seconds": 6.06,
+      "phase": "move",
+      "item": 0
+    },
+    {
+      "step": 3380,
+      "seconds": 6.76,
+      "phase": "retract",
+      "item": 0
+    },
+    {
+      "step": 3920,
+      "seconds": 7.84,
+      "phase": "done",
+      "item": 0
+    }
+  ],
+  "policy_sha256": "d48df1956c85b2e67059f6a2d30d6761de1eb7ce440c62eef3773f30765366f8"
+}
