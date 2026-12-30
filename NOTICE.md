@@ -9,3 +9,9 @@ This distribution contains an independent heuristic policy, a pinned PiPER workc
 - The videos use render-only geometry, recorded simulation state and an original programmatic soundtrack. No third-party music, demonstrations, voice recordings or physical robot footage are included. External Python packages and FFmpeg are installed separately.
 
 Product names identify the models and tasks. The work has no claimed endorsement from their manufacturers, the original benchmark authors or the upstream project.
+
+## Upstream model notice
+
+Third-party asset:
+- AgileX PiPER MJCF (assets/agilex_piper/piper.xml): MIT License,
+  adapted from google-deepmind/mujoco_menagerie (see assets/agilex_piper/LICENSE).
